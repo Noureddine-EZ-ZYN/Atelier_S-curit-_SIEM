@@ -1,0 +1,7 @@
+sudo tail -f /var/ossec/logs/alerts/alerts.log
+sudo systemctl status wazuh-agent
+sudo /var/ossec/bin/wazuh-control syscheck restart
+sudo grep passwd /var/ossec/queue/syscheck/syscheck.db
+sudo sh -c 'echo "testfim:x:9999:9999::/tmp:/bin/bash" >> /etc/passwd'
+sudo tee -a /etc/passwd
+sudo nano /var/ossec/etc/ossec.conf

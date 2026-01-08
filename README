@@ -1,0 +1,78 @@
+# Rapport de Projet : Atelier Sécurité des Endpoints et Supervision SIEM
+
+**PROJET DE FIN DE MODULE**  
+**Atelier : Sécurité des endpoints et supervision SIEM avec Wazuh**
+
+### Réalisé par :
+- Noureddine EZ-ZYN
+
+### Encadré par :
+**Pr. Azeddine KHIAT**
+
+**École Nationale Supérieure d'Électricité et de Mécanique (ENSET)**  
+
+
+---
+
+## Aperçu du Projet
+
+Ce projet consiste en la mise en œuvre d’une plateforme complète de supervision et de protection de la sécurité basée sur **Wazuh**, combinant les fonctionnalités **SIEM** (Security Information and Event Management) et **EDR** (Endpoint Detection and Response). L’ensemble est déployé sur **AWS Learner Lab**.
+
+### Objectifs
+- Déployer une solution open-source de SOC moderne
+- Superviser et protéger des endpoints Linux et Windows
+- Détecter des menaces en temps réel (bruteforce, élévation de privilèges, modifications sensibles, etc.)
+- Maîtriser les concepts de hardening, IAM et threat detection
+
+### Architecture du Lab
+- **Serveur Wazuh All-in-One** (Ubuntu 22.04) : Manager + Indexer + Dashboard
+- **Client Linux** (Ubuntu 22.04) : Agent Wazuh
+- **Client Windows** (Windows Server) : Agent Wazuh + Sysmon
+- Infrastructure AWS : VPC, Security Groups, instances EC2
+
+### Fonctionnalités Démontrées
+- Installation et configuration de Wazuh All-in-One
+- Enrôlement d’agents Linux et Windows
+- Détection d’attaques simulées :
+  - Tentatives SSH bruteforce
+  - Élévation de privilèges (sudo)
+  - Échecs de connexion RDP
+  - Création d’utilisateurs locaux
+  - Surveillance avancée avec Sysmon
+- Visualisation et analyse des alertes dans le dashboard Wazuh
+
+---
+
+## Table des Matières du Rapport
+
+1. [Introduction](#introduction)
+2. [Architecture du Lab](#architecture-du-lab)
+3. [Mise en place AWS Learner Lab](#mise-en-place-aws)
+4. [Installation Wazuh All-in-One](#installation-wazuh)
+5. [Enrôlement des clients](#enrôlement-des-clients)
+6. [Démonstration SIEM & EDR](#démonstrations)
+7. [Visualisation des événements](#visualisation)
+8. [Conclusion](#conclusion)
+
+
+---
+
+## Rapport Complet
+
+Le rapport détaillé au format PDF est disponible ici :  
+[**Rapport_Atelier_Wazuh.pdf**](Rapport_Atelier_Wazuh.pdf)
+
+---
+
+## Conclusion
+
+Cet atelier a permis de maîtriser la mise en place d’un SOC complet sur le cloud AWS, en combinant SIEM et EDR pour surveiller et sécuriser des environnements multi-OS. Les scénarios simulés ont démontré l’efficacité de Wazuh dans la détection en temps réel de menaces courantes.
+
+---
+
+## Lien du Dépôt
+
+Ce dépôt contient :
+- Le rapport PDF
+- Les captures d'écran
+- Scripts ou configurations utilisées

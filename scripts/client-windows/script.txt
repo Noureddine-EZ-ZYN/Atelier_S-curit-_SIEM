@@ -1,0 +1,18 @@
+cd C:\Users\Administrator\Downloads\Sysmon
+.\Sysmon64.exe -accepteula -i sysmonconfig.xml
+.\Sysmon64.exe -accepteula -c sysmonconfig.xml
+Restart-Service wazuh
+Get-Service wazuh
+notepad.exe
+notepad.exe
+calc.exe
+powershell.exe -Command "Write-Host 'Test Sysmon'"
+ping 8.8.8.8
+Invoke-WebRequest https://www.google.com
+echo "test" > C:\Windows\Temp\test.txt
+echo "modif" >> C:\Windows\Temp\test.txt
+Remove-Item C:\Windows\Temp\test.txt
+Stop-Service wazuh
+Start-Service wazuh
+notepad.exe
+notepad.exe
